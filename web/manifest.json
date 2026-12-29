@@ -1,0 +1,19 @@
+{
+  "name": "Flutter Widget Showcase",
+  "short_name": "Widgets",
+  "description": "Live Flutter widget examples in 18 categories, with interview notes.",
+  "lang": "en",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFFFFF",
+  "theme_color": "#3F51B5",
+  "categories": ["education", "developer"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icons/Icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/Icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/Icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/Icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

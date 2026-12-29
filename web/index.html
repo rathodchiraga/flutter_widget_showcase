@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Replaced by the --base-href argument of `flutter build web`. -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta name="description" content="Live Flutter widget examples in 18 categories, with interview notes.">
+  <meta name="theme-color" content="#3F51B5">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Widget Showcase">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>Flutter Widget Showcase</title>
+
+  <style>
+    body { margin: 0; background: #ffffff; }
+    #loading {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: system-ui, sans-serif;
+      color: #3F51B5;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #121212; }
+      #loading { color: #BAC3FF; }
+    }
+  </style>
+</head>
+<body>
+  <div id="loading" role="status">Loading Widget Showcase…</div>
+  <noscript>Please enable JavaScript to use this app.</noscript>
+
+  <script>
+    // Hide the loading text once Flutter draws its first frame.
+    window.addEventListener('flutter-first-frame', function () {
+      document.getElementById('loading').style.display = 'none';
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
