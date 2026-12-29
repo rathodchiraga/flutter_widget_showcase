@@ -17,6 +17,9 @@ import '../features/cupertino/cupertino_screen.dart';
 import '../features/accessibility/accessibility_screen.dart';
 import '../features/responsive/responsive_screen.dart';
 import '../features/utility/utility_screen.dart';
+import '../features/compare/compare_screen.dart';
+import '../features/starter/starter_screen.dart';
+import '../features/state_management/state_management_screen.dart';
 
 final categories = <WidgetCategory>[
   WidgetCategory('Button Widgets', builder: (_) => const ButtonsScreen()),
@@ -43,4 +46,10 @@ final categories = <WidgetCategory>[
     builder: (_) => const ResponsiveScreen(),
   ),
   WidgetCategory('Accessibility', builder: (_) => const AccessibilityScreen()),
+  WidgetCategory('Compare Widgets', builder: (_) => const CompareScreen()),
+  WidgetCategory(
+    'State Management',
+    builder: (_) => const StateManagementScreen(),
+  ),
+  WidgetCategory('Project Starter', builder: (_) => const StarterScreen()),
 ];
